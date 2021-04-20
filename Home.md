@@ -1,4 +1,4 @@
 ## Dynamics of the low-latitude upper ocean - Fundamentals
 ### Approximations
 * quasi-incompressibility implies Boussinesq approximation
-`rho = rho_0 + deltarho`
+<img src="https://render.githubusercontent.com/render/math?math=rho = rho_0 + deltarho>
